@@ -52,6 +52,15 @@ All 11 groups selected = exactly today's `export + selectIO(false) + metadata` o
 
 ---
 
+## Workflow Note
+
+Use Graphite (`gt`) for all branch and PR operations on this feature. Each PR
+is a branch stacked on the previous one. Create branches with `gt create` and
+submit with `gt submit` — do not push outside of Graphite to avoid tracking
+drift.
+
+---
+
 ## Delivery Plan (4 PRs)
 
 ### PR 1 — Tests (no implementation changes)
